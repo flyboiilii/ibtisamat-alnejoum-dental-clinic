@@ -18,6 +18,9 @@ Every page carries `noindex, nofollow, nocache` and a visible bilingual line say
 | Treatments | Treatments come from the clinic's Instagram bio and its own roll-up banners photographed on the public listing. | As recorded |
 | Photographs | Listing photographs only | The photographs on the page are the clinic's own photographs from its public Google listing, captioned on the page as exactly that. |
 | Review quote | One review, Arabic as written plus our English translation | Abbas Badr, 5 stars, a week before 17 December 2026. Arabic as written on the listing, with our English translation labelled as ours. |
+| Review topics | organization 5, humble clinic 4, polite staff 4, treatments 4 | The grouped topics on the clinic's Google reviews panel, read in the English listing on 17 December 2026. Only the topics shown on the panel are used; the labels are the listing's own. |
+| Owner posts | None on the listing | The listing's place panel carries no owner posts, updates or offers section (checked 17 December 2026). |
+| Arabic numerals | Arabic-Indic throughout, unbreakable | Every Arabic-Indic numeral run is wrapped in a span with class nw at render, and a build gate fails if any bare run survives in the body. Phone numbers, plus codes and unit numbers stay in Latin digits. |
 
 ## Deliberately left out
 
